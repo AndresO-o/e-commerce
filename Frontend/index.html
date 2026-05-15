@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ecommerce Login</title>
+</head>
+<body>
+  <h1>Registro</h1>
+
+  <input id="nombre" placeholder="Nombre"><br><br>
+  <input id="email" placeholder="Email"><br><br>
+  <input id="password" placeholder="Password"><br><br>
+
+  <button onclick="registrar()">Registrar</button>
+
+  <script>
+    async function registrar(){
+      const res = await fetch("http://localhost:5000/register", {
+        method:"POST",
+        headers:{ "Content-Type":"application/json" },
+        body: JSON.stringify({
+          nombre: document.getElementById("nombre").value,
+          email: document.getElementById("email").value,
+          password: document.getElementById("password").value
+        })
+      })
+
+      const data = await res.json()
+      alert(JSON.stringify(data))
+    }
+  </script>
+</body>
+</html>
