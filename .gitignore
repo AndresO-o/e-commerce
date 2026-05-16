@@ -1,0 +1,13 @@
+# Node
+nova-frontend/node_modules/
+nova-frontend/dist/
+
+# Python
+__pycache__/
+*.pyc
+
+# Env
+.env
+
+# Docker volumes
+mysql_data/

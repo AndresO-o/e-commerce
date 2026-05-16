@@ -48,8 +48,7 @@ CREATE TABLE orders (
 
 
 INSERT INTO users (email, password) VALUES 
-('admin@admin.com', '$2b$12$KIXQ4kE2lQ5vU0g8Z7uQ1e3gW5l6z8q3r6H1E6Y7k9n0QwXyZzABC');
-
+('admin@admin.com', '$2b$12$8yA4jvGHSlFZCeUBWdwekOUfwft0UKbmdLmOVAT5L2OGroJbg1nnm');
 
 INSERT INTO categories (name) VALUES 
 ('Electrónica'),
